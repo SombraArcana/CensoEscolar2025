@@ -1,0 +1,58 @@
+# ==========================================
+# AMBIENTE VIRTUAL & DEPENDÊNCIAS
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+bin/
+lib/
+include/
+share/
+
+# ==========================================
+# PYTHON (ARQUIVOS TEMPORÁRIOS E CACHE)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# ARQUIVOS DE DADOS (CSVs e BANCOS LOCAIS)
+# ==========================================
+# Ignora arquivos CSV pesados da pasta data/
+data/*.csv
+data/*.parquet
+data/stage/
+data/gold/
+
+# Ignora bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# CONFIGURAÇÕES DO SISTEMA E EDITORES
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+desktop.ini
+
+# ==========================================
+# LOGS E ESTADO DO AIRFLOW / DOCKER
+# ==========================================
+logs/
+*.log
+airflow-worker.pid
+standalone_admin_password.txt
+
+# ==========================================
+# VARIÁVEIS DE AMBIENTE E SEGREDOS
+# ==========================================
+.env
+*.pem
+*.key
